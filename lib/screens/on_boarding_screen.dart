@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:salt_plus/screens/auth/presentation/login_screen.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 class OnboardingScreen extends StatefulWidget {
@@ -48,7 +49,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               ],
             ),
 
-            // Skip Button
             Positioned(
               top: 10,
               right: 15,
@@ -65,7 +65,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               ),
             ),
 
-            // Bottom Navigation
             Positioned(
               bottom: 30,
               left: 0,
@@ -88,10 +87,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         shape: StadiumBorder(),
                       ),
                       onPressed: () {
-                        // Navigate to home or login
+                        Navigator.push(context, MaterialPageRoute(builder: (_)=> LoginScreen()));
                       },
                       child: Text(
-                        "Get start",
+                        "Get started",
                         style: TextStyle(color: primaryColor),
                       ),
                     ),
